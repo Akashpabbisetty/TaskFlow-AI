@@ -1,0 +1,21 @@
+# --- Web framework ---
+fastapi>=0.115
+uvicorn[standard]>=0.32
+
+# --- Config & validation ---
+pydantic>=2.9
+pydantic-settings>=2.6
+python-dotenv>=1.0
+
+# --- PostgreSQL (async) ---
+sqlalchemy[asyncio]>=2.0
+asyncpg>=0.30
+alembic>=1.13
+
+# --- MongoDB (async) ---
+motor>=3.6
+
+# --- Authentication ---
+bcrypt>=4.0
+pyjwt>=2.9
+email-validator>=2.0
